@@ -15,136 +15,60 @@
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:image" content="https://sakshikripalanii.github.io/og-image.png?v=2">
 <title>Sakshi Kripalani – Backend Software Engineer</title>
-<meta name="claude:search" content="Personal portfolio of Sakshi Kripalani, a backend software engineer working in Java, Spring Boot and Go. Shows impact numbers, experience, architecture diagrams of her projects (webhook delivery, Kafka order system, bank statement analyser), skills and education. Single-page developer portfolio with a light pastel look and animations.">
+<meta name="claude:search" content="Personal portfolio of Sakshi Kripalani, a backend software engineer working in Java, Spring Boot and Go. Shows impact numbers, experience, architecture diagrams of her projects (webhook delivery, Kafka order system, bank statement analyser), skills and education. Single-page developer portfolio with a warm, minimal look and animations.">
 <meta name="description" content="Sakshi Kripalani – Backend Software Engineer (Java, Go, Spring Boot, Distributed Systems).">
-<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&family=Fraunces:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;600&family=Newsreader:ital,wght@0,500;1,500&display=swap" rel="stylesheet">
 <style>
-:root{--bg:#fbf6ef;--ink:#1d1a1a;--muted:#6b6360;--red:#e8432e;--pink:#ffe1da;--card:#fff;--line:#e8ded3;color-scheme:only light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+:root{--bg:#f8f3ea;--ink:#2e2722;--muted:#6f6359;--accent:#a4492a;--line:#e0d5c5;color-scheme:only light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
 *{box-sizing:border-box}
-body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.7 "DM Sans",system-ui,sans-serif}
-.wrap{max-width:980px;margin:0 auto;padding:0 24px}
-a{color:var(--ink);text-decoration-color:var(--red);text-decoration-thickness:2px;text-underline-offset:4px}
-a:focus-visible{outline:2px solid var(--red);outline-offset:3px}
-nav{position:sticky;top:env(safe-area-inset-top,0px);z-index:5;background:var(--bg)}
-nav .wrap{display:flex;flex-wrap:wrap;gap:4px 22px;padding-top:16px;padding-bottom:16px;font-size:15px}
-nav b{margin-right:auto}
-nav a{text-decoration:none}nav a:hover{color:var(--red)}
-header.hero{padding:72px 0 88px}
-h1,h2,h3{font-family:"Fraunces",Georgia,serif;line-height:1.15}
-h1{font-size:clamp(46px,9vw,100px);line-height:1.02;letter-spacing:-.02em;margin:0 0 20px;clear:left}
-h1 em{color:var(--red);font-weight:400}
-.photo{width:120px;height:120px;border-radius:50%;object-fit:cover;box-shadow:0 0 0 8px var(--pink);margin-bottom:32px;display:block}
-.role{font-weight:700;color:var(--red);margin:0 0 8px}
-.lead{font-size:21px;max-width:32em;color:var(--muted)}
-.cta{display:flex;flex-wrap:wrap;gap:10px;margin-top:26px}
-.cta a{padding:10px 22px;border:2px solid var(--ink);border-radius:99px;text-decoration:none;font-weight:500;transition:.2s}
-.cta a:hover{background:var(--red);border-color:var(--red);color:#fff}
-section{padding:72px 0;border-top:1px solid var(--line);scroll-margin-top:90px}
-section>h2{font-size:clamp(32px,5vw,52px);margin:0 0 32px}
-section>h2::after{content:".";color:var(--red)}
-p{margin:0 0 14px}
-h3{font-size:25px;margin:0 0 8px}
-h4{margin:16px 0 4px;font-size:14px;color:var(--red)}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.7 "Instrument Sans",system-ui,sans-serif}
+.wrap{max-width:820px;margin:0 auto;padding:0 24px}
+a{color:var(--ink);text-decoration-color:var(--accent);text-underline-offset:4px}a:hover{color:var(--accent)}
+a:focus-visible,summary:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
+nav .wrap{display:flex;flex-wrap:wrap;gap:6px 22px;padding-top:22px;padding-bottom:22px;font-size:15px}
+nav b{margin-right:auto}nav a{text-decoration:none}
+h1,h2,h3{font-family:"Newsreader",Georgia,serif;font-weight:500}
+header.hero{padding:64px 0 80px}
+.photo{width:88px;height:88px;border-radius:50%;object-fit:cover;display:block;margin-bottom:28px}
+h1{font-size:clamp(38px,6.5vw,60px);line-height:1.12;margin:0 0 18px;letter-spacing:-.01em}
+h1 em{color:var(--accent)}
+.role{font-size:15px;color:var(--muted);margin:0 0 12px}
+.lead{font-size:20px;max-width:32em;color:var(--muted)}
+.cta{display:flex;flex-wrap:wrap;gap:8px 24px;margin-top:28px;font-weight:600}
+section{display:grid;grid-template-columns:150px minmax(0,1fr);gap:0 36px;padding:48px 0;border-top:1px solid var(--line)}
+section>h2{grid-column:1;grid-row:1/span 9;margin:0;font-size:22px;line-height:1.4}
+section>*{grid-column:2;min-width:0}
+p{margin:0 0 14px}h3{font-size:23px;line-height:1.35;margin:0 0 6px}
+h4{font-size:15px;margin:12px 0 2px}
 .meta,.edu span{font-size:15px;color:var(--muted)}
-ul{padding-left:18px}li{margin-bottom:8px}li::marker{color:var(--red)}
-.job{margin-bottom:44px}
-.card,.edu{background:var(--card);border-radius:24px;padding:32px;margin-bottom:28px;box-shadow:0 10px 40px rgba(80,40,30,.08)}
-.card{transition:transform .3s,box-shadow .3s,opacity .6s}
-.card:hover{transform:translateY(-6px);box-shadow:0 22px 50px rgba(232,67,46,.16)}
-#writing .cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr));gap:20px}
-#writing .card{margin:0}
-.edu b,.edu span{display:block}
-.chips{display:flex;flex-wrap:wrap;gap:8px;margin:12px 0}
-.chip{background:var(--pink);border-radius:99px;padding:2px 14px;font-size:14px}
-.box{display:grid;grid-template-columns:180px 1fr;gap:12px;padding:8px 0;border-bottom:1px solid var(--line)}
-.box h3{font-size:18px;margin:12px 0}
-.diagram{overflow-x:auto;margin:18px 0}
-.diagram svg{display:block;width:100%;min-width:560px;height:auto}
-.nb{fill:none;stroke:var(--ink);stroke-width:1.2}.hl{stroke:var(--red);stroke-width:2.4;fill:var(--pink)}.warn{stroke-dasharray:5 4}
+ul{padding-left:18px}li{margin-bottom:6px}li::marker{color:var(--accent)}
+.job+.job{margin-top:32px}
+.card{padding:0 0 28px;margin-bottom:28px;border-bottom:1px solid var(--line)}.card:last-child{border:0;margin:0;padding:0}
+.chips{display:flex;flex-wrap:wrap;font-size:14px;color:var(--muted);margin:8px 0}
+.chip:not(:last-child)::after{content:"·";margin:0 8px}
+summary{cursor:pointer;color:var(--accent);font-size:15px;font-weight:600;margin:8px 0}
+.diagram{overflow-x:auto}.diagram svg{display:block;width:100%;min-width:560px;height:auto}
+.nb{fill:none;stroke:var(--ink);stroke-width:1}.hl{stroke:var(--accent);stroke-width:2}.warn{stroke-dasharray:5 4}
 .dt,.ds{text-anchor:middle;fill:var(--ink);font-size:14px}.ds{fill:var(--muted);font-size:12px}
-.ar{fill:none;stroke:var(--muted);stroke-width:1.2}.ah{fill:var(--muted)}
-#contact{text-align:center}#contact .cta{justify-content:center}
-footer{padding:24px 0 36px;font-size:14px;color:var(--muted);text-align:center}
-@media (max-width:640px){section{padding:48px 0}header.hero{padding:40px 0 56px}.card,.edu{padding:20px}.box{display:block}}
-@media (prefers-reduced-motion:no-preference){
-  html{scroll-behavior:smooth}
-  .hero>*{animation:rise .8s both}
-  .hero>:nth-child(2){animation-delay:.1s}.hero>:nth-child(3){animation-delay:.2s}.hero>:nth-child(4){animation-delay:.3s}.hero>:nth-child(5){animation-delay:.4s}
-  .rv{opacity:0;translate:0 28px;transition:opacity .6s,translate .6s,transform .3s,box-shadow .3s}
-  .rv.in{opacity:1;translate:0 0}
-  .ar{stroke-dasharray:7 5;animation:flow 1s linear infinite}
-}
-@keyframes rise{from{opacity:0;transform:translateY(22px)}}
-@keyframes flow{to{stroke-dashoffset:-12}}
-/* poster layout */
-header.hero{text-align:center;padding:56px 0 72px}
-.photo{margin:0 auto 32px}
-h1{text-transform:uppercase;font-size:clamp(40px,10.5vw,116px);line-height:1.05}
-h1>span{display:block}
-h1 .small{font-size:.3em;letter-spacing:.12em;margin:14px 0}
-h1 em{font-style:normal;font-weight:700}
-.blob{display:inline-grid;place-items:center;width:1.5em;height:.8em;border-radius:99px;vertical-align:middle;font-style:normal;background:var(--red);color:#fff}
-.blob i{font-size:.5em}.blob{font-size:.85em}
-.blob.b{background:var(--ink)}.blob.c{width:.85em;background:var(--pink);color:var(--red)}
-.hero .lead{margin-inline:auto}.hero .cta{justify-content:center}
-section>h2{text-align:center;text-transform:uppercase}
-#projects .card{padding:0;overflow:hidden;display:flex;flex-direction:column;margin-bottom:48px}
-#projects .card>*{margin-inline:32px}
-#projects .card>h3{margin:0 0 22px;padding:44px 32px;background:var(--red);color:#fff;font-size:clamp(28px,5vw,46px);text-transform:uppercase}
-#projects .card:nth-child(even)>h3{background:var(--ink)}
-#projects .card:nth-child(3n)>h3{background:var(--pink);color:var(--ink)}
-#projects .card>:last-child{margin-bottom:28px}
-#contact>h2{font-size:clamp(40px,9vw,96px)}
-@media (max-width:640px){#projects .card>*{margin-inline:20px}#projects .card>h3{margin:0 0 18px;padding:30px 20px}}
-@media (prefers-reduced-motion:no-preference){.blob{animation:bob 3s ease-in-out infinite alternate}.blob.b{animation-delay:.6s}.blob.c{animation:spin 8s linear infinite}}
-@keyframes bob{to{transform:rotate(-8deg) scale(1.08)}}
-@keyframes spin{to{transform:rotate(360deg)}}
-/* midnight theme + motion */
-:root{--bg:#fbf9ff;--ink:#34304f;--muted:#6c6888;--red:#7259c4;--pink:#eee8ff;--card:#fff;--line:#e8e2f6;--peach:#ffdccd;--mint:#cdeee1;color-scheme:only light}
-.cta a:hover{color:var(--bg);transform:translateY(-4px)}
-h1 em{background:linear-gradient(90deg,var(--red),var(--peach),var(--mint),var(--red));background-size:300% 100%;-webkit-background-clip:text;background-clip:text;color:transparent}
-.blob,.blob.b{color:var(--bg)}.blob.a{background:var(--red)}.blob.b{background:var(--mint)}.blob.c{background:var(--peach);color:var(--bg)}
-#projects .card>h3,#projects .card:nth-child(n)>h3{background:var(--red);color:#34304f}
-#projects .card:nth-child(3n+2)>h3{background:var(--peach)}
-#projects .card:nth-child(3n)>h3{background:var(--mint)}
-.card,.edu{border:1px solid var(--line);box-shadow:none}
-.card:hover{border-color:var(--red);box-shadow:0 20px 50px rgba(196,181,253,.18)}
-.chip{transition:transform .2s,background .2s}.chip:hover{transform:translateY(-3px) rotate(-3deg);background:var(--red);color:var(--bg)}
-.ticker{overflow:hidden;border-block:1px solid var(--line);padding:14px 0;white-space:nowrap;text-transform:uppercase;font-weight:700;letter-spacing:.1em;color:var(--red)}
-.ticker div{display:inline-block}
-.glow{position:fixed;width:420px;height:420px;margin:-210px;left:0;top:0;border-radius:50%;background:radial-gradient(circle,rgba(150,125,230,.12),transparent 65%);pointer-events:none;transform:translate(var(--x,-999px),var(--y,-999px))}
-.bar{position:fixed;left:0;top:env(safe-area-inset-top,0px);height:3px;width:100%;background:var(--peach);z-index:9;transform-origin:left;transform:scaleX(0)}
-@media (prefers-reduced-motion:no-preference){
-  h1 em{animation:shine 6s linear infinite}
-  .ticker div{animation:slide 22s linear infinite}
-  .photo{animation:rise .8s both,float 4s ease-in-out 1s infinite}
-}
-@keyframes shine{to{background-position:300% 0}}
-@keyframes slide{to{transform:translateX(-50%)}}
-@keyframes float{50%{translate:0 -12px}}
-/* calm light hero */
-header.hero{padding:56px 0 64px;background:radial-gradient(circle at 15% 20%,#efe8ff,transparent 45%),radial-gradient(circle at 85% 30%,#ffe9df,transparent 42%),radial-gradient(circle at 60% 90%,#e0f5ec,transparent 45%)}
-h1{text-transform:none;font-size:clamp(34px,5.5vw,58px);line-height:1.2;font-weight:400}
-h1 em{font-style:italic;background:none;color:var(--red);animation:none}
-section>h2{text-transform:none}
-#projects .card>h3,#projects .card:nth-child(n)>h3{text-transform:none;font-size:26px;padding:24px 32px;background:var(--pink);color:var(--ink)}
-#projects .card:nth-child(3n+2)>h3{background:var(--peach)}
-#projects .card:nth-child(3n)>h3{background:var(--mint)}
-#contact>h2{font-size:clamp(34px,6vw,56px)}
-.ticker{background:var(--pink);font-size:14px}
+.ar{fill:none;stroke:var(--muted)}.ah{fill:var(--muted)}
+.box{display:grid;grid-template-columns:150px minmax(0,1fr);gap:12px;align-items:baseline}.box h3{font-size:17px}
+.edu{margin-bottom:16px}.edu b,.edu span{display:block}
+footer{border-top:1px solid var(--line);padding:24px 0 36px;font-size:14px;color:var(--muted)}
+@media (max-width:640px){section{display:block;padding:36px 0}section>h2{margin-bottom:18px}header.hero{padding:32px 0 48px}.box{display:block;margin-bottom:12px}}
+@media (max-width:640px){nav .wrap{gap:4px 14px;font-size:14px;padding-top:14px;padding-bottom:14px}nav b{flex-basis:100%}}
 </style>
 </head>
 <body>
 <nav><div class="wrap">
   <b>Sakshi Kripalani</b>
-  <a href="#about">About</a><a href="#experience">Experience</a><a href="#projects">Projects</a><a href="#writing">Writing</a><a href="#contact">Contact</a>
+  <a href="#about">About</a><a href="#projects">Projects</a><a href="#experience">Experience</a><a href="#writing">Writing</a><a href="#contact">Contact</a>
 </div></nav>
 
 <main class="wrap">
 <header class="hero">
   <img class="photo" src="https://cdn.hashnode.com/uploads/avatars/6b23e8dcae206b0f7d0e3874/32ba8cd2-44bd-424a-84b8-3d9b8a9d1352.png?w=320&h=320&fit=crop&crop=faces" alt="Sakshi Kripalani" width="150" height="150" onerror="this.remove()">
+  <p class="role">Backend engineer · Java and Go · Mumbai</p>
   <h1>Hi, I’m <em>Sakshi.</em><br>I build backend systems.</h1>
-  <p class="role">Sakshi Kripalani · Java and Go</p>
   <p class="lead">I write backend services in Java and Go. Right now that means a consent platform for India’s DPDP Act, where a change of consent has to reach every system that depends on it.</p>
   <div class="cta">
     <a href="mailto:sakshikripalani@gmail.com">Email</a>
@@ -153,38 +77,13 @@ section>h2{text-transform:none}
     <a href="https://hashnode.com/@SakshiKripalani" target="_blank" rel="noopener">Hashnode</a>
   </div>
 </header>
-<div class="ticker" aria-hidden="true"><div>Java ✦ Go ✦ Spring Boot ✦ Kafka ✦ Distributed Systems ✦ DPDP ✦ Java ✦ Go ✦ Spring Boot ✦ Kafka ✦ Distributed Systems ✦ DPDP ✦ </div><div>Java ✦ Go ✦ Spring Boot ✦ Kafka ✦ Distributed Systems ✦ DPDP ✦ Java ✦ Go ✦ Spring Boot ✦ Kafka ✦ Distributed Systems ✦ DPDP ✦ </div></div>
+
 
 <section id="about" class="about">
   <h2>About</h2>
   <p>I'm a backend engineer with 1.5+ years of professional experience. I work across Java/Spring Boot and Go, designing REST APIs, tuning SQL and shipping through Docker, Jenkins and Kubernetes.</p>
   <p>I like problems where correctness and performance both matter: concurrent webhook delivery with timeouts, bounded parallel exports, idempotent event processing. I have an MSc in Computer Science from Queen Mary University of London, focused on distributed systems and machine learning.</p>
-  <p>I use AI tools (Claude, Gemini, OpenCode) to move faster, and I always review and rewrite what they generate before it ships. I take part in code reviews, production support and API documentation, so I'm used to owning code after it goes live.</p>
-</section>
-
-<section id="experience">
-  <h2>Experience</h2>
-  <div class="job">
-    <h3>Software Developer · Repute Network</h3>
-    <div class="meta">Jul 2025 – Present</div>
-    <ul>
-      <li>Build and ship REST APIs in Go (Echo, GORM) for a DPDP Act compliant data consent system, with filtering, sorting and pagination through a white-listed query builder.</li>
-      <li>Designed a concurrent webhook delivery system (WaitGroup, mutex, 10s timeout) so one slow recipient doesn't hold up the rest.</li>
-      <li>Built a Spring Boot batch export: paged retrieval (100 per page, 100,000 row cap), bounded parallelism (max 10 threads) and immediate response validation, so a batch either succeeds or fails with a clear error.</li>
-      <li>Built batch import for single and file-based entries (up to 100), rejecting duplicates with a clear "already exists" error.</li>
-      <li>Added password authentication as a first step in front of the existing email-code login in Java/Spring Boot, with set, change and reset flows, lockout and rate limiting against guessing, and single-use reset tokens.</li>
-      <li>Containerised services with Docker; CI/CD with Jenkins deploying to Kubernetes. Monitor releases and resolve live issues using Headlamp and Grafana.</li>
-      <li>Active in code reviews and API documentation; work across Java, Go, Next.js and Vite with backend, frontend and QA teams.</li>
-    </ul>
-  </div>
-  <div class="job">
-    <h3>Software Developer · BITCOLLAGE</h3>
-    <div class="meta">Apr 2025 – Jul 2025</div>
-    <ul>
-      <li>Built an Excel batch import in Spring Boot, cutting a manual process from about 1 hour to about 10 minutes.</li>
-      <li>Delivered validated REST APIs with resilient error handling and improved report performance through schema and SQL tuning.</li>
-    </ul>
-  </div>
+  <p>I use AI tools (Claude, Gemini, OpenCode) to move faster, and I always review and rewrite what they generate before it ships.</p>
 </section>
 
 <section id="projects">
@@ -193,7 +92,7 @@ section>h2{text-transform:none}
     <div class="card">
       <h3>Concurrent Webhook Delivery (Go)</h3>
       <p>Part of the consent platform at Repute Network. When a consent changes, every subscribed recipient must be notified quickly, and one slow recipient must not hold up the rest.</p>
-      <div class="diagram">
+      <details><summary>How it works</summary><div class="diagram">
         <svg viewBox="0 0 640 220" role="img" aria-label="Consent change fans out through concurrent goroutines to three recipients with a 10 second timeout">
           <rect class="nb" x="10" y="85" width="130" height="50" rx="10"/>
           <text class="dt" x="75" y="108">Consent change</text><text class="ds" x="75" y="124">event</text>
@@ -210,7 +109,7 @@ section>h2{text-transform:none}
           <path class="ar" d="M370 125 C410 125 410 182 450 182"/><path class="ah" d="M450 182 l-8 -4 v8z"/>
           <text class="ds" x="410" y="212">10s timeout per call</text>
         </svg>
-      </div>
+      </div></details>
       <h4>Key decisions</h4>
       <p>Goroutines send in parallel; a WaitGroup collects them and a mutex guards shared results; a 10s timeout stops a slow endpoint from blocking everyone else.</p>
       <div class="chips"><span class="chip">Go</span><span class="chip">Echo</span><span class="chip">GORM</span><span class="chip">Concurrency</span></div>
@@ -219,7 +118,7 @@ section>h2{text-transform:none}
     <div class="card">
       <h3>Event-Driven Order &amp; Payment System</h3>
       <p>Two Spring Boot microservices that talk asynchronously over Kafka, built to behave correctly when messages are duplicated or processing fails.</p>
-      <div class="diagram">
+      <details><summary>How it works</summary><div class="diagram">
         <svg viewBox="0 0 640 200" role="img" aria-label="Order service publishes to Kafka, payment service consumes, failures go to a dead-letter topic">
           <rect class="nb" x="10" y="60" width="130" height="55" rx="10"/>
           <text class="dt" x="75" y="85">Order Service</text><text class="ds" x="75" y="102">Spring Boot</text>
@@ -234,7 +133,7 @@ section>h2{text-transform:none}
           <path class="ar" d="M465 115 V140"/><path class="ah" d="M465 140 l-4 -8 h8z"/>
           <text class="ds" x="172" y="78">publish after commit</text>
         </svg>
-      </div>
+      </div></details>
       <h4>Key decisions</h4>
       <p>Idempotency prevents double charging, events publish only after the DB commit, failed messages are redelivered and then parked in a dead-letter topic. Tested with JUnit and Mockito.</p>
       <div class="chips"><span class="chip">Java</span><span class="chip">Spring Boot</span><span class="chip">Kafka</span><span class="chip">JUnit</span><span class="chip">Mockito</span></div>
@@ -252,7 +151,7 @@ section>h2{text-transform:none}
     <div class="card">
       <h3>Two-Step Password Authentication (Java)</h3>
       <p>Part of the consent platform at Repute Network. Added a password as the first step in front of an existing email-code login, with set, change and reset flows.</p>
-      <div class="diagram"><svg viewBox="0 0 640 90" role="img" aria-label="Email and password, then an emailed one-time code, then a login session"><rect class="nb" x="10" y="18" width="170" height="55" rx="10"/><text class="dt" x="95" y="43">Email + password</text><text class="ds" x="95" y="60">returns a challenge ID</text><rect class="nb hl" x="235" y="18" width="170" height="55" rx="10"/><text class="dt" x="320" y="43">Emailed code</text><text class="ds" x="320" y="60">second lock</text><rect class="nb" x="460" y="18" width="170" height="55" rx="10"/><text class="dt" x="545" y="43">Login session</text><text class="ds" x="545" y="60">cookie set</text><path class="ar" d="M180 45 H235"/><path class="ah" d="M235 45 l-8 -4 v8z"/><path class="ar" d="M405 45 H460"/><path class="ah" d="M460 45 l-8 -4 v8z"/></svg></div>
+      <details><summary>How it works</summary><div class="diagram"><svg viewBox="0 0 640 90" role="img" aria-label="Email and password, then an emailed one-time code, then a login session"><rect class="nb" x="10" y="18" width="170" height="55" rx="10"/><text class="dt" x="95" y="43">Email + password</text><text class="ds" x="95" y="60">returns a challenge ID</text><rect class="nb hl" x="235" y="18" width="170" height="55" rx="10"/><text class="dt" x="320" y="43">Emailed code</text><text class="ds" x="320" y="60">second lock</text><rect class="nb" x="460" y="18" width="170" height="55" rx="10"/><text class="dt" x="545" y="43">Login session</text><text class="ds" x="545" y="60">cookie set</text><path class="ar" d="M180 45 H235"/><path class="ah" d="M235 45 l-8 -4 v8z"/><path class="ar" d="M405 45 H460"/><path class="ah" d="M460 45 l-8 -4 v8z"/></svg></div></details>
       <h4>Key decisions</h4>
       <p>Passwords stored only as hashes; lockout and rate limits against guessing; the same reply for known and unknown emails on password reset; single-use reset tokens; a token version so a password change signs out other devices.</p>
       <div class="chips"><span class="chip">Java</span><span class="chip">Spring Boot</span><span class="chip">JWT</span><span class="chip">MySQL</span></div>
@@ -261,7 +160,7 @@ section>h2{text-transform:none}
     <div class="card">
       <h3>Statement Insights</h3>
       <p>Upload a bank statement as CSV or PDF and ask about your spending in plain English. It shows category charts, monthly cash flow and recurring payments.</p>
-      <div class="diagram">
+      <details><summary>How it works</summary><div class="diagram">
         <svg viewBox="0 0 640 190" role="img" aria-label="A question goes to Gemini, or to keyword rules as a fallback, which pick analytics functions that calculate the answer">
           <rect class="nb" x="10" y="65" width="120" height="55" rx="10"/><text class="dt" x="70" y="97">Question</text>
           <rect class="nb hl" x="210" y="15" width="170" height="55" rx="10"/><text class="dt" x="295" y="40">Gemini</text><text class="ds" x="295" y="57">picks a function</text>
@@ -272,7 +171,7 @@ section>h2{text-transform:none}
           <path class="ar" d="M380 42 C420 42 420 80 460 80"/><path class="ah" d="M460 80 l-8 -4 v8z"/>
           <path class="ar" d="M380 145 C420 145 420 105 460 105"/><path class="ah" d="M460 105 l-8 -4 v8z"/>
         </svg>
-      </div>
+      </div></details>
       <h4>Key decisions</h4>
       <p>Card and account numbers are masked before storage or any AI call. PDFs are parsed on the server and never sent to Gemini. The model only chooses a function, so it never calculates a figure.</p>
       <div class="chips"><span class="chip">Next.js</span><span class="chip">TypeScript</span><span class="chip">Gemini API</span><span class="chip">PostgreSQL</span><span class="chip">Docker</span><span class="chip">Vitest</span></div>
@@ -292,6 +191,24 @@ section>h2{text-transform:none}
       <div class="chips"><span class="chip">Python</span><span class="chip">TensorFlow</span><span class="chip">Flask</span></div>
     </div>
 
+  </div>
+</section>
+
+<section id="experience">
+  <h2>Experience</h2>
+  <div class="job">
+    <h3>Software Developer · Repute Network</h3>
+    <div class="meta">Jul 2025 – Present</div>
+    <ul><li>Build and ship REST APIs in Go (Echo, GORM) for a DPDP Act compliant data consent system, with filtering, sorting and pagination through a white-listed query builder.</li><li>Designed a concurrent webhook delivery system (WaitGroup, mutex, 10s timeout) so one slow recipient doesn't hold up the rest.</li><li>Built a Spring Boot batch export: paged retrieval (100 per page, 100,000 row cap), bounded parallelism (max 10 threads) and immediate response validation, so a batch either succeeds or fails with a clear error.</li><li>Built batch import for single and file-based entries (up to 100), rejecting duplicates with a clear "already exists" error.</li></ul>
+<details><summary>More from this role</summary><ul><li>Added password authentication as a first step in front of the existing email-code login in Java/Spring Boot, with set, change and reset flows, lockout and rate limiting against guessing, and single-use reset tokens.</li><li>Containerised services with Docker; CI/CD with Jenkins deploying to Kubernetes. Monitor releases and resolve live issues using Headlamp and Grafana.</li><li>Active in code reviews and API documentation; work across Java, Go, Next.js and Vite with backend, frontend and QA teams.</li></ul></details>
+  </div>
+  <div class="job">
+    <h3>Software Developer · BITCOLLAGE</h3>
+    <div class="meta">Apr 2025 – Jul 2025</div>
+    <ul>
+      <li>Built an Excel batch import in Spring Boot, cutting a manual process from about 1 hour to about 10 minutes.</li>
+      <li>Delivered validated REST APIs with resilient error handling and improved report performance through schema and SQL tuning.</li>
+    </ul>
   </div>
 </section>
 
@@ -354,18 +271,8 @@ section>h2{text-transform:none}
 </section>
 </main>
 
-<footer><div class="wrap">© 2026 Sakshi Kripalani</div></footer>
+<footer><div class="wrap">© 2027 Sakshi Kripalani</div></footer>
 
-<script>
-if('IntersectionObserver' in window){
-  var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target);}});});
-  document.querySelectorAll('.card,.job,.box,.edu').forEach(function(el){el.classList.add('rv');io.observe(el);});
-}
-</script>
-<div class="bar" aria-hidden="true"></div><div class="glow" aria-hidden="true"></div>
-<script>
-addEventListener('pointermove',function(e){var g=document.querySelector('.glow');g.style.setProperty('--x',e.clientX+'px');g.style.setProperty('--y',e.clientY+'px');});
-addEventListener('scroll',function(){var h=document.documentElement;document.querySelector('.bar').style.transform='scaleX('+(h.scrollTop/(h.scrollHeight-h.clientHeight||1))+')';},{passive:true});
-</script>
+
 </body>
 </html>
